@@ -4,85 +4,117 @@
 
 ### AI & Business Analytics · Behavioral Data · Applied Research
 
-Machine Learning · NLP · Generative AI · Customer Intelligence · Data-Driven Decision-Making
+**Machine Learning · NLP · Generative AI · Customer Intelligence · Data-Driven Decision-Making**
+
+*Exploring the intersection of data, AI, human behavior, and business.*
 
 </div>
 
 ---
 
-## About
+## 👩‍💻 About Me
 
-I'm a Master's student combining **Management** with **Artificial Intelligence & Business Analytics**, with professional experience in **business analysis, customer analytics, and operational performance**.
+I'm currently pursuing a **dual degree**, combining a **Programme Grande École (Master in Management)** with an **MSc in Artificial Intelligence & Business Analytics**.
 
-I'm particularly interested in how **data and AI can help us understand behaviors, uncover meaningful patterns, and support better decisions**.
+Alongside my studies, I work as a **Business Analyst**, exploring how **customer and voice analytics** can support operational performance and **data-driven decision-making**.
 
-My interests lie at the intersection of **technology, business, human behavior, and research**, with a particular interest in transforming complex data into meaningful insights and real-world applications.
+I'm particularly interested in how **data and artificial intelligence can help us understand behaviors, uncover meaningful patterns, and support better decisions**.
+
+My interests lie at the intersection of **AI, behavioral data, business analytics, and applied research**.
+
+> **How can we use data and AI not only to predict outcomes, but to better understand behaviors and make better decisions?**
 
 ---
 
 ## 🔬 Areas I'm Exploring
 
-- 🧠 **Behavioral Data & Customer Intelligence**
-- 💬 **Natural Language Processing & Voice Analytics**
-- 🤖 **Machine Learning & Generative AI**
-- 📊 **Business Analytics & Decision-Making**
-- 🔎 **Applied Research**
+🧠 **Behavioral Data & Customer Intelligence**  
+Understanding behavioral patterns, customer interactions, and the insights hidden within complex data.
+
+💬 **NLP & Voice Analytics**  
+Exploring how language, feedback, and conversations can reveal intent, experience, and emerging patterns.
+
+🤖 **Machine Learning & Generative AI**  
+Experimenting with machine learning, Large Language Models, RAG, and AI-powered applications.
+
+📊 **Business Analytics & Decision-Making**  
+Turning complex data into interpretable insights that can support real-world business decisions.
+
+🔎 **Applied Research**  
+Exploring how analytical and research approaches can contribute to meaningful AI applications.
 
 ---
 
 ## 🛠️ Tech & Tools
 
-**Languages & Data**  
+### Languages & Data
 `Python` · `SQL` · `R`
 
-**Analytics**  
-`Excel` · `Dataiku` · `Data Analysis` · `Data Visualization`
-
-**AI & Machine Learning**  
+### AI & Machine Learning
 `Machine Learning` · `NLP` · `Generative AI` · `RAG`
 
-**Development**  
+### Analytics
+`Dataiku` · `Excel` · `Data Analysis` · `Data Visualization`
+
+### Development
 `Git` · `GitHub`
 
 ---
 
-## 🧪 What I'm Building
+## 🧪 Projects & Experiments
 
-I'm progressively developing projects that connect **technical experimentation, analytical thinking, and real-world business questions**.
+I'm progressively building a portfolio of projects at the intersection of **AI, analytics, behavioral data, and business**.
 
-My approach:
+Rather than focusing only on models, I aim to approach projects from the initial question to the final interpretation:
 
-**Understand → Explore → Experiment → Interpret → Decide**
+<div align="center">
 
-I'm particularly interested in questions such as:
+### Understand → Explore → Experiment → Interpret → Decide
 
-- How can behavioral data help us better understand customer needs and actions?
-- What can language and customer feedback reveal about intent and experience?
-- How can AI support smarter and more informed decision-making?
-- How can research methods contribute to more meaningful AI applications?
+</div>
+
+My projects will progressively explore areas such as:
+
+- 🧠 **Behavioral & Customer Analytics**
+- 💬 **NLP & Customer Voice Intelligence**
+- 🤖 **Generative AI & RAG**
+- 📊 **Business Analytics & Decision Support**
+- 🔬 **Applied AI Research**
+
+*Projects coming soon as I build, experiment, and learn.*
 
 ---
 
 ## 🚀 Current Focus
 
-I'm currently strengthening my skills in **Python, SQL, Machine Learning, NLP, and Generative AI**, while developing a portfolio at the intersection of:
+I'm currently strengthening my foundations in:
 
-<div align="center">
+`Python` · `SQL` · `Machine Learning` · `NLP` · `Generative AI` · `RAG`
 
-### Data × AI × Human Behavior × Business × Research
+while developing the ability to connect **technical depth, business understanding, and research thinking**.
 
-</div>
+---
+
+## 🔭 Research Interests
+
+`Behavioral Data` · `Customer Intelligence` · `NLP` · `Human Behavior`
+
+`Generative AI` · `AI for Decision-Making` · `Applied AI Research`
+
+I'm particularly interested in research questions at the intersection of **technology and real-world human or organizational challenges**.
 
 ---
 
 ## 🌱 What's Next?
 
-More projects coming soon.
+This GitHub is a work in progress, just like my technical journey.
 
-I'm building this GitHub step by step as a record of my **technical progression, experiments, and exploration of data and artificial intelligence**.
+Over time, this space will bring together **data analysis, machine learning, AI experimentation, and research-oriented projects**, with an increasing focus on real-world applications.
 
 <div align="center">
 
-### *Turning data into understanding, and understanding into better decisions.*
+### Data × AI × Human Behavior × Business × Research
+
+*Turning data into understanding, and understanding into better decisions.*
 
 </div>
