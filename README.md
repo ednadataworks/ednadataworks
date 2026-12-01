@@ -63,11 +63,11 @@ My portfolio includes projects in **statistical modeling, credit-risk analytics,
 
 ---
 
-## Research Interests
+## Areas of Interest
 
-`Behavioral Data` · `Customer Intelligence` · `NLP` · `Human-AI Interaction` · `Generative AI` · `AI for Decision-Making` · `Applied AI Research`
+`Artificial Intelligence` · `Data & Analytics` · `Machine Learning` · `NLP & Generative AI` · `Decision Intelligence` · `Applied Research`
 
-I'm particularly interested in research questions connecting **AI and data with real-world human, business, and organizational challenges**.
+I'm particularly interested in how **AI and data can address complex business, human, and organizational challenges**, from understanding patterns and behaviors to supporting better decisions.
 
 ## Current Focus
 
