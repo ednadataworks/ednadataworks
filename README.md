@@ -6,7 +6,6 @@
 
 Machine Learning · NLP · Generative AI · Customer Intelligence · Data-Driven Decision-Making
 
-*Un lien potentiellement dangereux a été supprimé*](https://www.linkedin.com/in/rangba-edna)
 
 </div>
 
