@@ -10,8 +10,6 @@
 
 </div>
 
----
-
 ## 👩‍💻 About Me
 
 I'm currently pursuing a **dual degree**, combining a **Programme Grande École (Master in Management)** with an **MSc in Artificial Intelligence & Business Analytics**.
@@ -19,8 +17,6 @@ I'm currently pursuing a **dual degree**, combining a **Programme Grande École 
 Alongside my studies, I work as a **Business Analyst**, exploring how **customer and voice analytics** can support operational performance and **data-driven decision-making**.
 
 I'm particularly interested in how **data and artificial intelligence can help us understand behaviors, uncover meaningful patterns, and support better decisions**.
-
-My interests lie at the intersection of **AI, behavioral data, business analytics, and applied research**.
 
 > **How can we use data and AI not only to predict outcomes, but to better understand behaviors and make better decisions?**
 
@@ -32,40 +28,36 @@ My interests lie at the intersection of **AI, behavioral data, business analytic
 Understanding behavioral patterns, customer interactions, and the insights hidden within complex data.
 
 💬 **NLP & Voice Analytics**  
-Exploring how language, feedback, and conversations can reveal intent, experience, and emerging patterns.
+Exploring how language, feedback, and conversations can reveal intent and customer experience.
 
 🤖 **Machine Learning & Generative AI**  
 Experimenting with machine learning, Large Language Models, RAG, and AI-powered applications.
 
 📊 **Business Analytics & Decision-Making**  
-Turning complex data into interpretable insights that can support real-world business decisions.
+Turning complex data into interpretable insights that can support real-world decisions.
 
 🔎 **Applied Research**  
-Exploring how analytical and research approaches can contribute to meaningful AI applications.
-
----
+Connecting analytical and research approaches with meaningful AI applications.
 
 ## 🛠️ Tech & Tools
 
-### Languages & Data
+**Languages & Data**  
 `Python` · `SQL` · `R`
 
-### AI & Machine Learning
+**AI & Machine Learning**  
 `Machine Learning` · `NLP` · `Generative AI` · `RAG`
 
-### Analytics
+**Analytics**  
 `Dataiku` · `Excel` · `Data Analysis` · `Data Visualization`
 
-### Development
+**Development**  
 `Git` · `GitHub`
 
 ---
 
 ## 🧪 Projects & Experiments
 
-I'm progressively building a portfolio of projects at the intersection of **AI, analytics, behavioral data, and business**.
-
-Rather than focusing only on models, I aim to approach projects from the initial question to the final interpretation:
+I'm building a portfolio of projects connecting **AI, analytics, behavioral data, and business**.
 
 <div align="center">
 
@@ -73,7 +65,7 @@ Rather than focusing only on models, I aim to approach projects from the initial
 
 </div>
 
-My projects will progressively explore areas such as:
+My projects will progressively explore:
 
 - 🧠 **Behavioral & Customer Analytics**
 - 💬 **NLP & Customer Voice Intelligence**
@@ -83,33 +75,25 @@ My projects will progressively explore areas such as:
 
 *Projects coming soon as I build, experiment, and learn.*
 
----
-
 ## 🚀 Current Focus
 
 I'm currently strengthening my foundations in:
 
 `Python` · `SQL` · `Machine Learning` · `NLP` · `Generative AI` · `RAG`
 
-while developing the ability to connect **technical depth, business understanding, and research thinking**.
+while learning to connect **technical depth, business understanding, and research thinking**.
 
 ---
 
 ## 🔭 Research Interests
 
-`Behavioral Data` · `Customer Intelligence` · `NLP` · `Human Behavior`
+`Behavioral Data` · `Customer Intelligence` · `NLP` · `Human Behavior` · `Generative AI` · `AI for Decision-Making` · `Applied AI Research`
 
-`Generative AI` · `AI for Decision-Making` · `Applied AI Research`
-
-I'm particularly interested in research questions at the intersection of **technology and real-world human or organizational challenges**.
-
----
+I'm particularly interested in questions at the intersection of **technology and real-world human or organizational challenges**.
 
 ## 🌱 What's Next?
 
-This GitHub is a work in progress, just like my technical journey.
-
-Over time, this space will bring together **data analysis, machine learning, AI experimentation, and research-oriented projects**, with an increasing focus on real-world applications.
+This GitHub documents my progression through **data analysis, machine learning, AI experimentation, and research-oriented projects**.
 
 <div align="center">
 
