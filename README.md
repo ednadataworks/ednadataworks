@@ -6,7 +6,7 @@
 
 **NLP · Machine Learning · Generative AI · Customer Intelligence · Data-Driven Decision-Making**
 
-*Exploring how data and AI can help understand behaviors, uncover meaningful patterns, and support better decisions.*
+*Exploring how data and AI can help understand behaviors and support better decisions.*
 
 </div>
 
@@ -16,27 +16,23 @@ I'm currently pursuing a **dual degree**, combining a **Programme Grande École 
 
 Alongside my studies, I work as a **Business Analyst**, exploring conversational data and how **customer and voice analytics** can support operational performance and data-driven decision-making.
 
-My background combines **business analysis, data analytics, operational performance, project management, and behavioral data**, with experience across both professional and research-oriented environments.
-
-I'm particularly interested in the intersection of **AI, human behavior, business, and decision-making**.
-
-> **How can we use data and AI not only to predict outcomes, but to better understand behaviors and make better decisions?**
+My background combines **business analysis, data analytics, operational performance, project management, and behavioral data**. I'm particularly interested in the intersection of **AI, human behavior, business, and research**.
 
 ---
 
-## Experience & Focus
+## Experience & Interests
 
 **Customer & Voice Analytics**  
 Exploring conversational data, customer contact drivers, trends and pain points, with a focus on NLP-based categorization, KPIs and performance analysis.
 
 **Data & Business Analytics**  
-Using data, reporting and performance indicators to support operational and business decision-making.
+Using data, reporting and performance indicators to understand business challenges and support decision-making.
 
 **Behavioral Data**  
-Experience contributing to behavioral data studies, strengthening my interest in understanding human behavior through data.
+Experience contributing to behavioral data studies, which developed my interest in understanding human behavior through data.
 
-**Digital & AI Projects**  
-Experience at the intersection of user needs, project management, analytics and AI-powered solutions.
+**AI & Digital Projects**  
+Experience working on projects combining user needs, conversational AI, analytics and digital solutions.
 
 ## Tech & Tools
 
@@ -56,39 +52,23 @@ Experience at the intersection of user needs, project management, analytics and 
 
 ## Selected Projects
 
-**AI Educational Chatbot**  
+**Educational AI Chatbot**  
 Co-developed an AI-powered educational chatbot designed to support history learning, combining user needs, conversational AI and project delivery.
 
 **Conversational AI & Recommendation Prototype**  
-Designed a team-based application prototype combining conversational NLP, user-preference analysis and personalized recommendations.
+Designed an application prototype combining conversational NLP, user-preference analysis and personalized recommendations.
 
-**Analytics & Machine Learning Portfolio**  
-Building practical projects across statistical modeling, credit-risk analytics, customer analytics, Python, R and data visualization.
-
-<div align="center">
-
-### Understand → Explore → Experiment → Interpret → Decide
-
-</div>
-
-## Research Interests
-
-`Behavioral Data` · `Customer Intelligence` · `NLP` · `Human Behavior` · `Human-AI Interaction` · `Generative AI` · `AI for Decision-Making` · `Applied AI Research`
-
-I'm particularly interested in research questions connecting **technology with real-world human, business, and organizational challenges**.
+**Data & Analytics Projects**  
+My portfolio includes projects in **statistical modeling, credit-risk analytics, customer analytics, data visualization, Python and R**.
 
 ---
 
-## Current Direction
+## Research Interests
 
-I'm continuing to develop my technical depth in **data analytics, machine learning, NLP and Generative AI**, while exploring how these technologies can be applied to meaningful business and research questions.
+`Behavioral Data` · `Customer Intelligence` · `NLP` · `Human-AI Interaction` · `Generative AI` · `AI for Decision-Making` · `Applied AI Research`
 
-My goal is to build a profile that connects **technical capability, business understanding, human behavior, and research thinking**.
+I'm particularly interested in research questions connecting **AI and data with real-world human, business, and organizational challenges**.
 
-<div align="center">
+## Current Focus
 
-### Data × AI × Human Behavior × Business × Research
-
-*Turning data into understanding, and understanding into better decisions.*
-
-</div>
+I'm continuing to develop my technical expertise in **data analytics, machine learning, NLP and Generative AI**, while building projects that connect technical methods with meaningful business and research questions.
