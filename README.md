@@ -6,7 +6,6 @@
 
 Machine Learning · NLP · Generative AI · Customer Intelligence · Data-Driven Decision-Making
 
-
 </div>
 
 ---
